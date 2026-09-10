@@ -1922,6 +1922,44 @@
 			],
 			"settings": {
 				"foreground": "#fc5698",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"scope": [
+				"source.rust entity.name.type",
+				"entity.name.type.rust",
+				"entity.name.type.numeric.rust"
+			],
+			"settings": {
+				"foreground": "#116d61",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"scope": [
+				"keyword.other.fn.rust"
+			],
+			"settings": {
+				"foreground": "#116d61",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"scope": [
+				"keyword.other.rust"
+			],
+			"settings": {
+				"foreground": "#116d61",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": [
+				"entity.name.function.macro.rust"
+			],
+			"settings": {
+				"foreground": "#fc5698",
 				"fontStyle": ""
 			}
 		},
@@ -1936,12 +1974,19 @@
 		},
 		{
 			"scope": [
+				"meta.use.rust"
+			],
+			"settings": {
+				"foreground": "#d66666",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": [
 				"keyword.control.rust",
 				"keyword.operator.arrow.skinny.rust",
-				"keyword.other.fn.rust",
 				"punctuation.brackets.curly.rust",
 				"keyword.operator.assignment.equal.rust",
-				"entity.name.type.result.rust",
 				"keyword.operator.logical.rust",
 				"keyword.operator.question.rust"
 			],
@@ -1952,10 +1997,12 @@
 		},
 		{
 			"scope": [
-				"keyword.other.rust"
+				"meta.attribute.rust",
+				"punctuation.definition.attribute.rust",
+				"punctuation.brackets.attribute.rust"
 			],
 			"settings": {
-				"foreground": "#0285f9",
+				"foreground": "#8b5cf6",
 				"fontStyle": ""
 			}
 		},
@@ -1971,15 +2018,6 @@
 		{
 			"scope": [
 				"variable.other.rust"
-			],
-			"settings": {
-				"foreground": "#ACEEEE",
-				"fontStyle": ""
-			}
-		},
-		{
-			"scope": [
-				"entity.name.type.rust"
 			],
 			"settings": {
 				"foreground": "#ACEEEE",
@@ -2014,25 +2052,6 @@
 			],
 			"settings": {
 				"foreground": "#ECEFF4",
-				"fontStyle": ""
-			}
-		},
-		{
-			"scope": [
-				"punctuation.definition.attribute.rust",
-				"punctuation.brackets.attribute.rust"
-			],
-			"settings": {
-				"foreground": "#ffe61c",
-				"fontStyle": "bold"
-			}
-		},
-		{
-			"scope": [
-				"meta.attribute.rust"
-			],
-			"settings": {
-				"foreground": "#ffe61c",
 				"fontStyle": ""
 			}
 		},
@@ -2090,15 +2109,6 @@
 			"settings": {
 				"foreground": "#2a2436",
 				"fontStyle": "bold"
-			}
-		},
-		{
-			"scope": [
-				"entity.name.function.macro.rust"
-			],
-			"settings": {
-				"foreground": "#ffe61c",
-				"fontStyle": ""
 			}
 		},
 		{

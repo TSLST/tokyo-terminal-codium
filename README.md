@@ -3,9 +3,9 @@ Type: Doc
 Use: Readme docs for Tokyo Terminal theme, VS Codium/Code version.
 Tags: !!str "#documentation #theme"
 Creation: 2026-01-15
-Update: 2026-08-28
+Update: 2026-09-10
 Contributors: [神縁]
-Version: !!str 1.3.1
+Version: !!str 1.3.2
 ---
 
 
@@ -101,13 +101,14 @@ For developers/writers nostalgic of the future. For those who conceptualize like
 - [ ] Check `source.ts punctuation.decorator` and other tokens. Not sure what these are yet and they are under a sentinel color for now.
 - [x] **MarkDown** $\mathbf{[Full \space support]}$
 - [x] **C** $\mathbf{[Full \space support]}$
-- [ ] **C++** Some support, needs more work, 1.3.1 once validated
+- [ ] **C++** Some support, needs more work, 1.4.0 once validated
 - [x] **C\#**
 - [x] **KaTeX** $\mathbf{[Full \space support]}$
 - [x] **LaTeX**
 - [x] **json** $\mathbf{[Full \space support]}$
 - [x] **YAML** $\mathbf{[Full \space support]}$
 - [x] **Python** $\mathbf{[Full \space support]}$
+- [x] **Rust** $\mathbf{[Full \space support]}$
 - [x] **HTML**
 - [x] **VBA** $\mathbf{[Full \space support]}$ of .**cls** via serkonda7 `VBA` extension for syntax tokens
 - [x] **CSS** $\mathbf{[Full \space support]}$
@@ -119,7 +120,6 @@ For developers/writers nostalgic of the future. For those who conceptualize like
 - [x] **Git**
 - [x] **SQL**
 - [x] **Ts**
-- [x] **Rust**
 - [x] **Solidity** via juanfranblanco Solidity extension. Either the extension is rigged or the author is being downvoted by malicious actors, beware.
 - [x] **php**
 - [x] **XML**

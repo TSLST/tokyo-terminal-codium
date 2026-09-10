@@ -3,7 +3,7 @@ Type: Doc
 Use: Readme docs for Tokyo Terminal theme, VS Codium/Code version.
 Tags: !!str "#documentation #theme"
 Creation: 2026-01-15
-Update: 2026-08-28
+Update: 2026-09-10
 Contributors: [神縁]
 ---
 
@@ -60,3 +60,5 @@ Minor tweaks. I am thinking about developping a cfg keywords extensions as the g
 Added C# tokens. It should cover a relatively large scope. Tweaking more would need to actually code in cs.
 - **2026-08-28 T 18:00 + 02:00**:<br>
 Added .lua scripts tokens. Not sure if `local` keyword should be cyan like a type or purple like a decorator. Also, decorators should probably be italic and purple rather than bold.
+- **2026-09-10 T 14:28 + 02:00**:<br>
+Reworked the basic **Rust** tokens a bit. Full Support for **Rust** lang from now on.
