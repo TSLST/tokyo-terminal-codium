@@ -5,7 +5,7 @@ Tags: ["#documentation","#theme"]
 Creation: 2026-01-15
 Update: 2026-12-03
 Contributors: [神縁]
-Version: !!str 1.3.3
+Version: !!str 1.3.4
 ---
 
 # Changelog

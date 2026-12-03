@@ -532,7 +532,7 @@
 				"keyword.control.directive.conditional.c"
 			],
 			"settings": {
-				"foreground": "#D66666",
+				"foreground": "#3465a4",
 				"fontStyle": "bold"
 			}
 		},
@@ -1903,7 +1903,7 @@
 				"meta.tag.preprocessor.xml punctuation.definition.tag.xml"
 			],
 			"settings": {
-				"foreground": "#D66666",
+				"foreground": "#3465a4",
 				"fontStyle": "bold"
 			}
 		},
@@ -3761,7 +3761,7 @@
 				"punctuation.definition.directive.c"
 			],
 			"settings": {
-				"foreground": "#d66666",
+				"foreground": "#3465a4",
 				"fontStyle": "bold"
 			}
 		},
