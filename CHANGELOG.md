@@ -1,10 +1,11 @@
 ---
 Type: Doc
 Use: Readme docs for Tokyo Terminal theme, VS Codium/Code version.
-Tags: !!str "#documentation #theme"
+Tags: ["#documentation","#theme"]
 Creation: 2026-01-15
-Update: 2026-09-10
+Update: 2026-12-03
 Contributors: [神縁]
+Version: !!str 1.3.3
 ---
 
 # Changelog
@@ -62,3 +63,5 @@ Added C# tokens. It should cover a relatively large scope. Tweaking more would n
 Added .lua scripts tokens. Not sure if `local` keyword should be cyan like a type or purple like a decorator. Also, decorators should probably be italic and purple rather than bold.
 - **2026-09-10 T 14:28 + 02:00**:<br>
 Reworked the basic **Rust** tokens a bit. Full Support for **Rust** lang from now on.
+- **2026-12-03 T 12:34 + 02:00**:<br>
+I noticed python had built-in comment reminders, they are only few but \[NOTE,FIXME,BUG,TODO,XXX,HACK\] all work natively (Missing \[REVIEW,!!!,???\]). Old red is now used for these while it made more sense to use blue links for the import section. Minor tweaks along. I decided to leave `constant.character.escape.markdown` in #999998 but solid candidates are `#116d61` and `#ffe61c`. `meta.tag.structure.p.start.html entity.name.tag.html` kept at #999998 as being a specific punctuation tag although I hesitated for a second to bring it back to pink. `string.unquoted.plain.in.yaml` is now in bright blue #3465a4 rather than being treated as a link, it was first thought to be the Obsidian links in square brackets color but now I am not sure what this is in yaml so I put a pretty sentinel value.

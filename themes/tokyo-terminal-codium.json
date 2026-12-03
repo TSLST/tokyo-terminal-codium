@@ -798,7 +798,7 @@
 				"source.solidity keyword.control.pragma"
 			],
 			"settings": {
-				"foreground": "#d66666",
+				"foreground": "#3465a4",
 				"fontStyle": "bold"
 			}
 		},
@@ -912,7 +912,7 @@
 				"keyword.control.import.go"
 			],
 			"settings": {
-				"foreground": "#d66666",
+				"foreground": "#3465a4",
 				"fontStyle": "bold"
 			}
 		},
@@ -2116,7 +2116,7 @@
 				"keyword.other.import.java"
 			],
 			"settings": {
-				"foreground": "#d66666"
+				"foreground": "#3465a4"
 			}
 		},
 		{
@@ -3105,7 +3105,7 @@
 				"meta.flow-sequence.yaml"
 			],
 			"settings": {
-				"foreground": "#3465a4",
+				"foreground": "#0285f9",
 				"fontStyle": ""
 			}
 		},
@@ -3185,6 +3185,13 @@
 		},
 		{
 			"scope": "keyword.control.import.python",
+			"settings": {
+				"foreground": "#3465a4",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"scope": "keyword.codetag.notation.python",
 			"settings": {
 				"foreground": "#d66666",
 				"fontStyle": "bold"
@@ -3428,7 +3435,7 @@
 				"keyword.control.directive.define.c"
 			],
 			"settings": {
-				"foreground": "#D66666",
+				"foreground": "#3465a4",
 				"fontStyle": "bold"
 			}
 		},
@@ -3894,7 +3901,16 @@
 				"meta.parameter.newcommand.latex"
 			],
 			"settings": {
-				"foreground": "#ECEFF4",
+				"foreground": "#E3E9AE",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"scope":[
+				"meta.group.braces.latex"
+			],
+			"settings": {
+				"foreground": "#F1ADFF",
 				"fontStyle": ""
 			}
 		},

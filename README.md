@@ -1,11 +1,11 @@
 ---
 Type: Doc
 Use: Readme docs for Tokyo Terminal theme, VS Codium/Code version.
-Tags: !!str "#documentation #theme"
+Tags: ["#documentation","#theme"]
 Creation: 2026-01-15
-Update: 2026-09-10
+Update: 2026-12-03
 Contributors: [神縁]
-Version: !!str 1.3.2
+Version: !!str 1.3.3
 ---
 
 
@@ -64,8 +64,8 @@ For developers/writers nostalgic of the future. For those who conceptualize like
 ## Palette
 -------------------------
 
-| Color           | Hex        | Usage |
-|---              |---         |--- |
+| Color           | Hex       | Usage |
+|---              |---        |--- |
 | Black           | `#060507` | Darkest Background for text and coding   |
 | Magenta         | `#2a2436` | Lighter Background for teminals and UI, also semi-hidden backreturn/separators signs and null values |
 | BrightCyan      | `#34e2e2` | Main text, Object and classes names, section names in conf |
@@ -77,12 +77,12 @@ For developers/writers nostalgic of the future. For those who conceptualize like
 | BrightGreen     | `#A3FF8C` | Strings, hashtags   |
 | Green           | `#7fff00` | Comments in some languages, math symbols in KaTeX |
 | BrightRed       | `#FF3B3B` | Errors and Bool = false   |
-| Blue            | `#3465a4` | Links   |
+| Blue            | `#3465a4` | Links Metaprocessors and loaders   |
 | BrightBlue      | `#0285f9` | Rarely used super accent, Header 6 |
 | BrightWhite     | `#ECEFF4` | Plaintext, code symbols   |
 | BrightBlack     | `#999988` | Comments in some languages, punctuation, Header 5 |
 | White           | `#ACEEEE` | Variables in code, tables content  |
-| +oldRed         | `#d66666` | Metaprocessors and loaders   |
+| +oldRed         | `#d66666` | Attention keywords in python comments |
 | +Pink           | `#F1ADFF` | Decimal numbers in code, unresolved boolean, `this` keyword when in italic, values and keywords in `.ini`  |
 | +Gold           | `#E3E9AE` | Property keys in yaml & json files, arguments  |
 
